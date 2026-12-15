@@ -1,0 +1,10 @@
+.DS_Store
+node_modules/
+dist/
+src/render
+src/*.dat
+src/prev/
+src/*.wav
+src/type*.json
+src/chapters.txt
+*.log

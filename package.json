@@ -1,0 +1,20 @@
+{
+  "name": "turbofan-3d",
+  "version": "1.0.0",
+  "private": true,
+  "description": "以 WebGL 2 展示民航雙軸渦扇的運轉、零件拆解與氣流路徑",
+  "type": "module",
+  "scripts": {
+    "build": "node src/build.mjs",
+    "model": "node src/gltf.mjs",
+    "test": "node tests/model.mjs && node tests/interface.cjs",
+    "movie": "bash src/render.sh movie",
+    "thumbnails": "bash src/render.sh thumbnails"
+  },
+  "engines": { "node": ">=22.13.0" },
+  "devDependencies": {
+    "esbuild": "0.25.12",
+    "three": "0.180.0",
+    "jsdom": "27.4.0"
+  }
+}
