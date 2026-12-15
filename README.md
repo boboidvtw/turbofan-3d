@@ -1,10 +1,10 @@
 # 航空渦扇發動機 3D 互動模型
 
-[開啟 3D 互動模型](https://boboidvtw.github.io/turbofan-3d/) · [下載可編輯的 GLB 動畫](https://github.com/boboidvtw/turbofan-3d/raw/refs/heads/main/assets/turbofan.glb)
+[開啟 3D 互動模型](https://boboidvtw.github.io/turbofan-3d/) · [觀看 76 秒 YouTube 動畫](https://youtu.be/cgh64F5nCqA) · [下載可編輯的 GLB 動畫](https://github.com/boboidvtw/turbofan-3d/raw/refs/heads/main/assets/turbofan.glb)
 
 一具渦扇發動機裡，風扇和高壓壓縮機如何各自以不同的速度旋轉？切換到「雙軸」，剖開橘色高壓外軸，就能看到穿過它的青色低壓內軸。
 
-![渦扇發動機剖面與多級葉列](assets/cover.jpg)
+[![渦扇發動機剖面與多級葉列，點圖觀看 76 秒動畫](assets/cover.jpg)](https://youtu.be/cgh64F5nCqA)
 
 ## 探索模型
 
